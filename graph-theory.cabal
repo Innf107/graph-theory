@@ -1,0 +1,114 @@
+cabal-version: 2.2
+
+-- This file has been generated from package.yaml by hpack version 0.38.1.
+--
+-- see: https://github.com/sol/hpack
+
+name:           graph-theory
+version:        0.1.0.0
+description:    Please see the README on GitHub at <https://github.com/githubuser/graph-theory#readme>
+homepage:       https://github.com/githubuser/graph-theory#readme
+bug-reports:    https://github.com/githubuser/graph-theory/issues
+author:         Author name here
+maintainer:     example@example.com
+copyright:      2025 Author name here
+license:        BSD-3-Clause
+license-file:   LICENSE
+build-type:     Simple
+extra-source-files:
+    README.md
+    CHANGELOG.md
+
+source-repository head
+  type: git
+  location: https://github.com/githubuser/graph-theory
+
+library
+  exposed-modules:
+      Algorithms
+      Graph
+      Lib
+  other-modules:
+      Paths_graph_theory
+  autogen-modules:
+      Paths_graph_theory
+  hs-source-dirs:
+      src
+  default-extensions:
+      OverloadedStrings
+      BlockArguments
+      StrictData
+      OverloadedRecordDot
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-name-shadowing
+  build-depends:
+      async
+    , base >=4.7 && <5
+    , containers
+    , hashable
+    , mtl
+    , parallel
+    , process
+    , random
+    , text
+    , unordered-containers
+    , vector
+  default-language: GHC2024
+
+executable graph-theory-exe
+  main-is: Main.hs
+  other-modules:
+      Paths_graph_theory
+  autogen-modules:
+      Paths_graph_theory
+  hs-source-dirs:
+      app
+  default-extensions:
+      OverloadedStrings
+      BlockArguments
+      StrictData
+      OverloadedRecordDot
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-name-shadowing -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      async
+    , base >=4.7 && <5
+    , containers
+    , graph-theory
+    , hashable
+    , mtl
+    , parallel
+    , process
+    , random
+    , text
+    , unordered-containers
+    , vector
+  default-language: GHC2024
+
+test-suite graph-theory-test
+  type: exitcode-stdio-1.0
+  main-is: Spec.hs
+  other-modules:
+      Paths_graph_theory
+  autogen-modules:
+      Paths_graph_theory
+  hs-source-dirs:
+      test
+  default-extensions:
+      OverloadedStrings
+      BlockArguments
+      StrictData
+      OverloadedRecordDot
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-name-shadowing -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      async
+    , base >=4.7 && <5
+    , containers
+    , graph-theory
+    , hashable
+    , mtl
+    , parallel
+    , process
+    , random
+    , text
+    , unordered-containers
+    , vector
+  default-language: GHC2024
